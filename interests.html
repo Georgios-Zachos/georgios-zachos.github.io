@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <link href="styles.css" rel="stylesheet">
-        <title> Personal Website </title>
+        <title> Georgios Zachos | Interests </title>
     </head>
     <body>
         <header>
@@ -16,7 +17,10 @@
                         👤 Undergraduate student <br>
                         🎓 Department of Computer Science &amp; Engineering <br>
                         📍 University of Ioannina <br>
-                        ✉️ <a href="mailto:cs0XXXX@uoi.gr "> cs05799@uoi.gr </a>
+                        ✉️ <a href="mailto:cs05799@uoi.gr"> cs05799@uoi.gr </a>
+                        <blockquote class="bio-quote">
+                            "The best way to predict the future is to invent it." — <span>Alan Kay</span>
+                        </blockquote>
                     </address>
                 </div>
             </section>
@@ -24,40 +28,70 @@
             <hr>
 
             <!-- Navigation menu -->
-            <nav class="main-navigation"> 
-		<a href="index.html"> 🏠 Home </a> &nbsp;
-                <a href="courses.html"> Courses </a> &nbsp;
-                <a href="projects.html"> Projects </a> &nbsp;
-                <a href="skills.html"> Skills </a> &nbsp;
-                <a href="interests.html"> Interests </a> &nbsp;
+            <nav class="main-navigation">
+                <a href="index.html"> 🏠 Home </a> &nbsp;
+                <a href="courses.html"> 📚 Courses </a> &nbsp;
+                <a href="projects.html"> 💻 Projects </a> &nbsp;
+                <a href="skills.html"> 🛠️ Skills </a> &nbsp;
+                <a href="interests.html" class="active"> 🎯 Interests </a> &nbsp;
             </nav>
+
+		<div class="lang-switcher">
+                	<a href="interests.html" class="active">🇬🇧 EN</a>
+                	<a href="interests-el.html">🇬🇷 ΕΛ</a>
+           	</div>
+
         </header>
         <!-- Up to this line, all files must have the same code -->
 
         <main>
 
             <section id="interests">
-                <h2 class="highlighted"> Interests </h2>
-                <ul>
-                    <li> 💻 Coding! </li>
-                    <li> 🏀 Playing Basketball! </li>
-                    <li> 🎻 Playing the Violin! </li>
-		    <li> 🧗🏻‍♂️ Hiking! </li>
+                <h2 class="highlighted semester-header" style="margin-top: 0;">
+                    <span>🎯 Interests</span>
+                    <span class="semester-badge">Beyond Code</span>
+                </h2>
+                <ul class="skills-grid">
+                    <li>
+                        <div class="skill-icon">💻</div>
+                        <div class="skill-info">
+                            <strong>Coding</strong>
+                            <span>Building projects and learning new technologies.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="skill-icon">🏀</div>
+                        <div class="skill-info">
+                            <strong>Basketball</strong>
+                            <span>Playing and staying active.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="skill-icon">🎻</div>
+                        <div class="skill-info">
+                            <strong>Violin</strong>
+                            <span>Practicing music in my free time.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="skill-icon">🧗🏻‍♂️</div>
+                        <div class="skill-info">
+                            <strong>Hiking</strong>
+                            <span>Exploring trails and nature.</span>
+                        </div>
+                    </li>
                 </ul>
             </section>
 
         </main>
 
         <footer>
-            <div style="text-align: center;">
-                <p>&copy; 2026 Name Surname. All rights reserved.</p>
-                <!-- If you don't want the text bellow to appear, put it in comments like this one. -->
-                <p>This website is created for educational purposes.
-                    <span style="color: #800000; font-weight: bold;">
-                        All information is provided for demonstration only.
-                    </span>
-                </p>
-            </div>
+            <p>&copy; 2026 Georgios Zachos. All rights reserved.</p>
+            <p>This website is created for educational purposes.
+                <span style="color: #cbd5e1; font-style: italic;">
+                    All information is provided for demonstration only.
+                </span>
+            </p>
         </footer>
     </body>
 </html>

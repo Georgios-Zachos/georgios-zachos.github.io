@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <link href="styles.css" rel="stylesheet">
-        <title> Personal Website </title>
+        <title> Georgios Zachos | Courses </title>
     </head>
     <body>
         <header>
@@ -16,7 +17,10 @@
                         👤 Undergraduate student <br>
                         🎓 Department of Computer Science &amp; Engineering <br>
                         📍 University of Ioannina <br>
-                        ✉️ <a href="mailto:cs0XXXX@uoi.gr "> cs05799@uoi.gr </a>
+                        ✉️ <a href="mailto:cs05799@uoi.gr"> cs05799@uoi.gr </a>
+                        <blockquote class="bio-quote">
+                            "The best way to predict the future is to invent it." — <span>Alan Kay</span>
+                        </blockquote>
                     </address>
                 </div>
             </section>
@@ -24,50 +28,48 @@
             <hr>
 
             <!-- Navigation menu -->
-            <nav class="main-navigation"> 
-		<a href="index.html"> 🏠 Home </a> &nbsp;
-                <a href="courses.html"> Courses </a> &nbsp;
-                <a href="projects.html"> Projects </a> &nbsp;
-                <a href="skills.html"> Skills </a> &nbsp;
-                <a href="interests.html"> Interests </a> &nbsp;
+            <nav class="main-navigation">
+                <a href="index.html"> 🏠 Home </a> &nbsp;
+                <a href="courses.html" class="active"> 📚 Courses </a> &nbsp;
+                <a href="projects.html"> 💻 Projects </a> &nbsp;
+                <a href="skills.html"> 🛠️ Skills </a> &nbsp;
+                <a href="interests.html"> 🎯 Interests </a> &nbsp;
             </nav>
+
+		<div class="lang-switcher">
+                	<a href="courses.html" class="active">🇬🇧 EN</a>
+                	<a href="courses-el.html">🇬🇷 ΕΛ</a>
+            	</div>
+
         </header>
         <!-- Up to this line, all files must have the same code -->
 
         <main>
 
             <section id="courses">
-                <h2 class="highlighted"> Courses </h2>
-                <ul>
-                    <li>
-                        First Semester Courses
-                    	<ul>
-				<li> MYY101 English for Computer Science </li>
-				<li> MYY102 Calculus I </li>
-				<li> MYY103 General Physics </li>
-                    		<li> MYY104 Linear Algebra </li>
-                    		<li> MYY105 Introduction to Programming </li>
-                    		<li> MYY106 Introduction to Computer Science </li>
-                    	</ul>
-                    </li>
-                    <li>
-                        ...
-                    </li>
+                <h2 class="highlighted semester-header" style="margin-top: 0;">
+                    <span>📚 Courses</span>
+                    <span class="semester-badge">Winter 2026-2027</span>
+                </h2>
+		<ul class="courses-list">
+                    <li><span class="course-code">MYY101</span> English for Computer Science I</li>
+                    <li><span class="course-code">MYY102</span> Calculus I</li>
+                    <li><span class="course-code">MYY103</span> General Physics</li>
+                    <li><span class="course-code">MYY104</span> Linear Algebra</li>
+                    <li><span class="course-code">MYY105</span> Introduction to Programming</li>
+                    <li><span class="course-code">MYY106</span> Introduction to Computer Science</li>
                 </ul>
             </section>
 
-	</main>
+        </main>
 
         <footer>
-            <div style="text-align: center;">
-                <p>&copy; 2026 Name Surname. All rights reserved.</p>
-                <!-- If you don't want the text bellow to appear, put it in comments like this one. -->
-                <p>This website is created for educational purposes.
-                    <span style="color: #800000; font-weight: bold;">
-                        All information is provided for demonstration only.
-                    </span>
-                </p>
-            </div>
+            <p>&copy; 2026 Georgios Zachos. All rights reserved.</p>
+            <p>This website is created for educational purposes.
+                <span style="color: #cbd5e1; font-style: italic;">
+                    All information is provided for demonstration only.
+                </span>
+            </p>
         </footer>
     </body>
 </html>

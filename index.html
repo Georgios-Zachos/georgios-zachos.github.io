@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <link href="styles.css" rel="stylesheet">
-        <title> Personal Website </title>
+        <title> Georgios Zachos | Home </title>
     </head>
     <body>
         <header>
@@ -16,44 +17,85 @@
                         👤 Undergraduate student <br>
                         🎓 Department of Computer Science &amp; Engineering <br>
                         📍 University of Ioannina <br>
-                        ✉️ <a href="mailto:cs0XXXX@uoi.gr "> cs05799@uoi.gr </a>
+                        ✉️ <a href="mailto:cs05799@uoi.gr"> cs05799@uoi.gr </a>
+                        <blockquote class="bio-quote">
+                            "The best way to predict the future is to invent it." — <span>Alan Kay</span>
+                        </blockquote>
                     </address>
                 </div>
             </section>
 
             <hr>
 
-            <!-- Navigation menu -->
-            <nav class="main-navigation"> 
-		<a href="index.html"> 🏠 Home </a> &nbsp;
-                <a href="courses.html"> Courses </a> &nbsp;
-                <a href="projects.html"> Projects </a> &nbsp;
-                <a href="skills.html"> Skills </a> &nbsp;
-                <a href="interests.html"> Interests </a> &nbsp;
+            <nav class="main-navigation">
+                <a href="index.html" class="active">🏠 Home</a> &nbsp;
+                <a href="courses.html">📚 Courses</a> &nbsp;
+                <a href="projects.html">💻 Projects</a> &nbsp;
+                <a href="skills.html">🛠️ Skills</a> &nbsp;
+                <a href="interests.html">🎯 Interests</a> &nbsp;
             </nav>
+
+	    <div class="lang-switcher">
+                	<a href="index.html" class="active">🇬🇧 EN</a>
+                	<a href="index-el.html">🇬🇷 ΕΛ</a>
+            </div>
+
         </header>
-        <!-- Up to this line, all files must have the same code -->
 
         <main>
+            <section id="home">
+                <h2 class="highlighted semester-header" style="margin-top: 0;">
+                    <span>🏠 Welcome</span>
+                    <span class="semester-badge">1st Year Student</span>
+                </h2>
+                <p>👋 Hi! I'm a first-year undergraduate student at the <strong>Department of Computer Science &amp; Engineering</strong>, University of Ioannina. This portfolio showcases my academic journey, projects, technical skills, and interests.</p>
 
-	    <section id="home">
-		<h2 class="highlighted"> Home </h2>
-		<p>Welcome to my personal hub of code, projects, and interests!</p>
-		<p>It is currently under construction.</p>
-	    </section>	
-	
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">student@uoi — bash</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="prompt">student@uoi:~$</span> <span class="cmd">whoami</span></p>
+                        <p><span class="key">&gt; dept:</span>     CSE, University of Ioannina (1st year)</p>
+                        <p><span class="key">&gt; location:</span> Ioannina, Greece</p>
+                        <p><span class="key">&gt; focus:</span>    Building a strong CS foundation</p>
+                        <p><span class="key">&gt; status:</span>   Open to learning &amp; new challenges</p>
+                        <p><span class="prompt">student@uoi:~$</span><span class="cursor"></span></p>
+                    </div>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Courses (1st Sem)</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Core Skills</span>
+                    </div>
+                </div>
+
+                <div class="latest-update">
+                    <span class="update-badge">Updated Dec 2026</span>
+                    <span>Added bilingual support (EN / ΕΛ) and redesigned responsive cards across all sections.</span>
+                </div>
+            </section>
         </main>
 
         <footer>
-            <div style="text-align: center;">
-                <p>&copy; 2026 Name Surname. All rights reserved.</p>
-                <!-- If you don't want the text bellow to appear, put it in comments like this one. -->
-                <p>This website is created for educational purposes.
-                    <span style="color: #800000; font-weight: bold;">
-                        All information is provided for demonstration only.
-                    </span>
-                </p>
-            </div>
+            <p>&copy; 2026 Georgios Zachos. All rights reserved.</p>
+            <p>This website is created for educational purposes.
+                <span style="color: #cbd5e1; font-style: italic;">
+                    All information is provided for demonstration only.
+                </span>
+            </p>
         </footer>
     </body>
 </html>
